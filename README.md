@@ -1,7 +1,7 @@
 <div align="center">
   <!-- Optional: Add a cool banner image here -->
   <!-- Example: <img src="https://github.com/Michael-ctrl-eng/Michael-ctrl-eng/blob/main/profile-banner.png?raw=true" alt="Profile Banner" style="width: 100%; max-width: 800px; border-radius: 10px;"/> -->
-  <h1>👋 Hi There! I'm Michael (Michael-ctrl-eng)</h1>
+  <h1>👋 Hi There! I'm Mariam </h1>
 </div>
 
 ---
