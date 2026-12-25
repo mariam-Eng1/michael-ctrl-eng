@@ -71,9 +71,9 @@ I work with a diverse set of technologies, always picking the right tool for the
 These stats reflect my activity and preferred technologies:
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Michael-ctrl-eng&show_icons=true&theme=radical&hide_rank=false" alt="Michael-ctrl-eng GitHub Stats"/>
+
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Michael-ctrl-eng&theme=radical" alt="Michael-ctrl-eng GitHub Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Michael-ctrl-eng&layout=compact&theme=radical&hide_progress=true" alt="Top Languages"/>
+  
 </div>
 
 ---
